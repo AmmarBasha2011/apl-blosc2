@@ -1,0 +1,20 @@
+{
+  "name": "blosc2",
+  "package": "blosc2",
+  "version": "1.0.0",
+  "title": "مكتبة blosc2 — ضغط_البيانات_عالي_السرعة للغة APL",
+  "description": "ضغط_البيانات_عالي_السرعة. كلمات عربية للغة APL تلف حزمة blosc2.",
+  "entry": "blosc2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "blosc2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "blosc2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-blosc2"
+}
